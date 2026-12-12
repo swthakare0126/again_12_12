@@ -12,5 +12,13 @@ resource_group = {
     name     = "vikcs"
     location = "centralindia"
   }
+      rg4 = {
+    name     = "apple"
+    location = "centralindia"
+  }
+      rg5 = {
+    name     = "jalebi"
+    location = "centralindia"
+  }
 
 }
