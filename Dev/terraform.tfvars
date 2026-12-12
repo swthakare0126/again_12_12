@@ -8,4 +8,9 @@ resource_group = {
     name     = "zandu"
     location = "centralindia"
   }
+    rg3 = {
+    name     = "vikcs"
+    location = "centralindia"
+  }
+
 }
